@@ -60,17 +60,7 @@ export default function SiteFooter() {
             <a className="site-footer__email" href="mailto:chourasiarrc@gmail.com">
               chourasiarrc@gmail.com
             </a>
-          </div>
-        </div>
-
-        <div className="site-footer__bottom">
-          <p>© {new Date().getFullYear()} RRC ZYVON PRIVATE LIMITED. All rights reserved.</p>
-          <nav className="site-footer__legal" aria-label="Legal information">
-            <a href="./terms.html">Terms &amp; Conditions</a>
-            <a href="./privacy-policy.html">Privacy Policy</a>
-            <a href="./disclaimer.html">Disclaimer</a>
-          </nav>
-          <nav className="site-footer__social-nav" aria-label="Social media">
+            <h3 className="site-footer__subheading">Social Links</h3>
             <ul className="site-footer__social">
               {socialPlatforms.map(({ label, href }) => (
                 <li key={label}>
@@ -80,6 +70,15 @@ export default function SiteFooter() {
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+
+        <div className="site-footer__bottom">
+          <p>© {new Date().getFullYear()} RRC ZYVON PRIVATE LIMITED. All rights reserved.</p>
+          <nav className="site-footer__legal" aria-label="Legal information">
+            <a href="./terms.html">Terms &amp; Conditions</a>
+            <a href="./privacy-policy.html">Privacy Policy</a>
+            <a href="./disclaimer.html">Disclaimer</a>
           </nav>
           <a href="#home">Back to top <ArrowUpRight aria-hidden="true" size={14} /></a>
         </div>

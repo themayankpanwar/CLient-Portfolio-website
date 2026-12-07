@@ -1765,8 +1765,7 @@ section[id],
   font-size: 0.68rem;
 }
 
-.site-footer__legal,
-.site-footer__social-nav {
+.site-footer__legal {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1777,11 +1776,6 @@ section[id],
   color: rgb(255 255 255 / 67%);
   text-decoration: none;
   transition: color var(--transition-standard);
-}
-
-.site-footer__social {
-  margin: 0;
-  padding: 0;
 }
 
 .site-footer__bottom a {
