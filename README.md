@@ -15,7 +15,7 @@ These `VITE_` variables are exposed in the browser bundle; use the EmailJS publi
 
 ## Legal pages
 
-The production build includes standalone `terms.html`, `privacy-policy.html`, and `disclaimer.html` pages linked from the site footer. The wording is general website copy; have it reviewed for the company's actual practices and applicable laws before relying on it as legal advice.
+The production build includes standalone `terms.html`, `privacy-policy.html`, and `disclaimer.html` pages linked from the site footer. Before publication, confirm the governing-law jurisdiction, registered-office details, privacy/grievance contact requirements, and actual Cloudflare, EmailJS, mailbox and data-retention settings. The legal wording is a draft for review, not legal advice or a claim of statutory compliance.
 
 Currently, two official plugins are available:
 
