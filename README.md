@@ -13,6 +13,10 @@ The contact form sends enquiries through EmailJS. To configure it:
 
 These `VITE_` variables are exposed in the browser bundle; use the EmailJS public key and restrict allowed origins in the EmailJS dashboard. If the values are missing, the form will not send and will show the direct contact email as a fallback.
 
+## Legal pages
+
+The production build includes standalone `terms.html`, `privacy-policy.html`, and `disclaimer.html` pages linked from the site footer. The wording is general website copy; have it reviewed for the company's actual practices and applicable laws before relying on it as legal advice.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
